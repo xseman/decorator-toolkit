@@ -25,16 +25,16 @@
 		"build": "tsc --build",
 		"fmt": "dprint fmt",
 		"fmt:check": "dprint check",
-		"typecheck": "tsc --noEmit",
-		"typecheck:test": "tsc -p tsconfig.test.json",
-		"test": "bun test src/ --coverage --coverage-reporter=text --coverage-reporter=lcov --concurrent",
+		"typecheck": "bun check",
+		"typecheck:test": "bun check -p tsconfig.test.json",
+		"test": "bun test src/ --coverage-reporter=text --coverage-reporter=lcov --concurrent",
 		"test:watch": "bun test src/ --watch --coverage --concurrent"
 	},
 	"devDependencies": {
-		"@types/bun": "^1.4.2",
+		"@types/bun": "^1.5.0",
 		"@types/node": "^24.13.3",
 		"dprint": "~0.57.4",
-		"typescript": "~7.0.2"
+		"typescript": "~7.1.2"
 	},
 	"engines": {
 		"node": ">=22",
