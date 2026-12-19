@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.6.1](https://github.com/xseman/decorator-toolkit/compare/v0.6.0...v0.6.1) (2026-12-19)
+
+
+### Build System
+
+* move to Bun 1.5 and TypeScript 7.1.2 ([#15](https://github.com/xseman/decorator-toolkit/issues/15)) ([e9b142c](https://github.com/xseman/decorator-toolkit/commit/e9b142cf01386381716a8f22c5ad7c14844fc033))
+
+
+### Maintenance
+
+* bump xseman/coverage to v0.4.1 ([#17](https://github.com/xseman/decorator-toolkit/issues/17)) ([8f5967a](https://github.com/xseman/decorator-toolkit/commit/8f5967ac20009466ae7d1443b697c6bf41667d1e))
+
 ## [0.6.0](https://github.com/xseman/decorator-toolkit/compare/v0.5.0...v0.6.0) (2026-11-23)
 
 
